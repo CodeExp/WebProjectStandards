@@ -10,6 +10,10 @@ Tous les modèles de WebProjectStandards, en notes Markdown pour Obsidian. Chaqu
 
 Les fichiers d'origine (.odt, .ods, .gan) restent à côté de chaque note.
 
+## Où en est le process
+
+État du process et reste à faire : [[Process de création de site web - Suivi]].
+
 ## Nouveau : le parcours client
 
 Le questionnaire de premier rendez-vous est aussi découpé en quatre temps et par équipe : [[0 - Parcours client]].
